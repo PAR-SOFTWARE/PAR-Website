@@ -30,7 +30,7 @@ const services = [
   },
   {
     name: 'Custom software',
-    does: "The system off-the-shelf tools can't give you, built around how your business actually runs.",
+    does: "The system off-the-shelf tools can't give you, built around how your business runs.",
     includes: 'Bespoke · Scalable · Integrations',
   },
   {
@@ -51,9 +51,9 @@ const Services = () => (
       <div className="section-head">
         <div>
           <p className="eyebrow">Services</p>
-          <h2 className="h-section">Six things we do. All of them in-house.</h2>
+          <h2 className="h-section">Six things we do, all in-house.</h2>
         </div>
-        <p>No subcontractors, no offshore handoff. Every line below is built by the two people who quoted it.</p>
+        <p>We don&rsquo;t subcontract any of it or send it offshore.</p>
       </div>
 
       <Scorecard>
@@ -99,7 +99,7 @@ const Services = () => (
             </span>
           </span>
           <span role="cell" className="sc-hide">
-            One contract, one team, one number to call
+            One contract and one number to call
           </span>
           <span role="cell" className="sc-hide">
             <a href="#contact">Book a call →</a>

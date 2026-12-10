@@ -3,7 +3,7 @@ import Navigation from '@/components/Navigation';
 import Footer from '@/components/Footer';
 
 export const metadata: Metadata = {
-  title: 'Delete Your Account — CPS App',
+  title: 'Delete your CPS app account',
   description: 'How to request deletion of your CPS (Cape Piscatorial Society) app account and data.',
   alternates: {
     canonical: '/support/cps/delete-account',
@@ -19,14 +19,14 @@ const DeleteAccountPage = () => (
           Support &middot; CPS App
         </p>
         <h1>
-          Delete Your Account
+          Delete your account
         </h1>
         <p>
           The CPS app (Cape Piscatorial Society) is developed and published by Par Software (Pty) Ltd. This page
           explains how to request deletion of your CPS app account and what happens to your data when you do.
         </p>
 
-        <h2>How to Request Deletion</h2>
+        <h2>How to request deletion</h2>
         <ol>
           <li>Open the CPS app and go to Profile.</li>
           <li>
@@ -43,7 +43,7 @@ const DeleteAccountPage = () => (
           confirm your identity and process the request within 30 days.
         </p>
 
-        <h2>What Gets Deleted</h2>
+        <h2>What gets deleted</h2>
         <ul>
           <li>Your name, email address, and account credentials</li>
           <li>Membership and licence details linked to your profile</li>
@@ -51,7 +51,7 @@ const DeleteAccountPage = () => (
           <li>Catch reports and photos you submitted</li>
         </ul>
 
-        <h2>What May Be Retained</h2>
+        <h2>What may be kept</h2>
         <p>
           Some information is kept after account deletion where required for legal, financial, or club-administration
           reasons:
@@ -70,7 +70,7 @@ const DeleteAccountPage = () => (
           Once these retention periods lapse, the remaining data is permanently deleted.
         </p>
 
-        <h2>Privacy Policy</h2>
+        <h2>Privacy policy</h2>
         <p>
           For more detail on what we collect and how it&rsquo;s used, see our{' '}
           <a href="/privacy">Privacy Policy</a>.

@@ -99,9 +99,9 @@ const Work = () => (
             <p className="kicker">Brand &amp; website</p>
             <h3>Will&rsquo;s Oven</h3>
             <p>
-              A brand system and online home for a founder-led bakery making stone-ground Ezekiel bread,
-              flour and rusks, built to tell the story behind an ancient recipe and turn readers into regular
-              customers.
+              A brand system and website for a founder-led bakery that makes stone-ground Ezekiel bread,
+              flour and rusks. The site tells the story of the ancient recipe behind the bread and is built to
+              turn readers into regular customers.
             </p>
             <Tags items={['Brand system', 'Website', 'Food & retail']} />
           </div>

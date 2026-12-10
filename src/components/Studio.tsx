@@ -12,13 +12,13 @@ const Studio = () => (
         <h2 className="eyebrow accent">The studio</h2>
         <p className="studio-lede">
           Par Software is Ruben and Erik. We&rsquo;ve built software together for six years and delivered 20
-          projects for 10 clients. We stay small on purpose: when you call, you get the engineer who wrote
-          your code, and your brief never passes through a middleman.
+          projects for 10 clients. We stay small on purpose, so your brief never passes through a
+          middleman.
         </p>
         <ul className="principles">
           <li>The person you brief writes the code.</li>
-          <li>We quote before we build. In writing.</li>
-          <li>Your data is your data. Full stop.</li>
+          <li>We quote in writing before we build.</li>
+          <li>Your data stays yours. We never sell it.</li>
         </ul>
       </div>
 

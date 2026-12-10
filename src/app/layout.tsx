@@ -12,11 +12,11 @@ export const metadata: Metadata = {
   metadataBase: new URL(BASE_URL),
 
   title: {
-    default: 'PAR SOFTWARE – AI Automation & Software Development South Africa',
+    default: 'PAR SOFTWARE | AI Automation & Software Development South Africa',
     template: '%s | PAR SOFTWARE',
   },
   description:
-    'PAR SOFTWARE is a South African tech company specialising in AI automation, custom software development, web development, and mobile apps. Based in South Africa, serving businesses across Africa.',
+    'PAR SOFTWARE is a South African software studio that builds AI automation, custom software, websites and mobile apps for businesses across Africa.',
   keywords: [
     'AI Automation South Africa',
     'Software Development South Africa',
@@ -41,15 +41,15 @@ export const metadata: Metadata = {
     locale: 'en_ZA',
     url: BASE_URL,
     siteName: 'PAR SOFTWARE',
-    title: 'PAR SOFTWARE – AI Automation & Software Development South Africa',
+    title: 'PAR SOFTWARE | AI Automation & Software Development South Africa',
     description:
-      'South African tech company specialising in AI automation, custom software, web development, and mobile apps. Transforming African businesses with intelligent solutions.',
+      'South African software studio building AI automation, custom software, websites and mobile apps.',
     images: [
       {
         url: '/og-image.png',
         width: 1200,
         height: 630,
-        alt: 'PAR SOFTWARE – AI Automation & Software Development South Africa',
+        alt: 'PAR SOFTWARE | AI Automation & Software Development South Africa',
       },
     ],
   },
@@ -57,9 +57,9 @@ export const metadata: Metadata = {
   // Twitter / X
   twitter: {
     card: 'summary_large_image',
-    title: 'PAR SOFTWARE – AI Automation & Software Development South Africa',
+    title: 'PAR SOFTWARE | AI Automation & Software Development South Africa',
     description:
-      'South African tech company specialising in AI automation, custom software, web development, and mobile apps.',
+      'South African software studio building AI automation, custom software, websites and mobile apps.',
     images: ['/og-image.png'],
     creator: '@parsoftware',
   },
@@ -103,7 +103,7 @@ const jsonLd = {
   '@id': BASE_URL,
   name: 'PAR SOFTWARE',
   description:
-    'South African tech company specialising in AI automation, custom software development, web development, and mobile apps.',
+    'South African software studio building AI automation, custom software, websites and mobile apps.',
   url: BASE_URL,
   telephone: '',
   email: 'ruben@parsoftware.co.za',

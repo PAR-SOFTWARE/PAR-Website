@@ -7,7 +7,7 @@ const Footer = () => (
       <div className="footer-top">
         <div className="footer-brand">
           <Image src="/logo.png" alt="Par Software logo" width={56} height={56} />
-          <p>Software studio building for South Africa and beyond.</p>
+          <p>A two-person software studio in South Africa.</p>
         </div>
         <nav aria-label="Footer" className="footer-nav">
           <div>

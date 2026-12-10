@@ -8,9 +8,9 @@ import Contact from '@/components/Contact';
 import Footer from '@/components/Footer';
 
 export const metadata: Metadata = {
-  title: 'PAR SOFTWARE – AI Automation & Software Development South Africa',
+  title: 'PAR SOFTWARE | AI Automation & Software Development South Africa',
   description:
-    'PAR SOFTWARE specialises in AI automation, custom software, web development, and mobile apps for South African businesses. Get a free quote today.',
+    'PAR SOFTWARE builds AI automation, custom software, websites and mobile apps for South African businesses. Get a free quote.',
   alternates: {
     canonical: '/',
   },

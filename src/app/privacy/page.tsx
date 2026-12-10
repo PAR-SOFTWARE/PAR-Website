@@ -35,7 +35,7 @@ const PrivacyPage = () => (
           By using any Par Software application, you agree to the terms of this Privacy Policy.
         </p>
 
-        <h2>1. Who We Are</h2>
+        <h2>1. Who we are</h2>
         <p>
           Par Software (Pty) Ltd is a software company registered in South Africa. We are the responsible party
           (operator) for your personal information as defined under the Protection of Personal Information Act, 4 of
@@ -46,7 +46,7 @@ const PrivacyPage = () => (
           <a href="mailto:erik@parsoftware.co.za">erik@parsoftware.co.za</a>
         </p>
 
-        <h2>2. What We Collect</h2>
+        <h2>2. What we collect</h2>
         <p>
           We only collect personal information that is necessary for you to use our applications. This may include:
         </p>
@@ -56,11 +56,8 @@ const PrivacyPage = () => (
           <li>Information you actively provide while using the app (e.g. bookings, records, reports)</li>
           <li>Basic usage data to ensure the app functions correctly</li>
         </ul>
-        <p>
-          We do not collect any information beyond what is needed to deliver the app&rsquo;s functionality.
-        </p>
 
-        <h2>3. How We Use Your Information</h2>
+        <h2>3. How we use your information</h2>
         <p>
           Your information is used solely to provide and improve the application you are using. Specifically:
         </p>
@@ -74,16 +71,16 @@ const PrivacyPage = () => (
           We do not use your data for advertising, profiling, or any purpose unrelated to delivering the application.
         </p>
 
-        <h2>4. We Do Not Sell Your Data</h2>
+        <h2>4. We do not sell your data</h2>
         <p>
           We will never sell, rent, trade, or otherwise transfer your personal information to third parties for
-          commercial purposes. Your data is your data. Full stop.
+          commercial purposes.
         </p>
 
-        <h2>5. Data Security and Encryption</h2>
+        <h2>5. Data security and encryption</h2>
         <p>
-          We take data security seriously. All personal information processed by Par Software is protected using
-          industry-standard security measures, including:
+          All personal information processed by Par Software is protected using industry-standard security
+          measures, including:
         </p>
         <ul>
           <li>Encryption in transit (TLS/HTTPS) for all data sent between your device and our servers</li>
@@ -96,28 +93,28 @@ const PrivacyPage = () => (
           measures to protect your information against unauthorised access, loss, or disclosure.
         </p>
 
-        <h2>6. Data Sharing</h2>
+        <h2>6. Data sharing</h2>
         <p>
           We do not share your personal information with third parties except where strictly necessary to operate
           our services (e.g. cloud hosting providers), and only under binding confidentiality and data processing
           agreements. We do not share data with advertisers, data brokers, or marketing platforms.
         </p>
 
-        <h2>7. Data Retention</h2>
+        <h2>7. Data retention</h2>
         <p>
           We retain your personal information for as long as your account is active or as required to provide you
           with the service. You may request deletion of your data at any time (see Section 9). Where we are required
           by law to retain certain records, we will do so for the minimum required period.
         </p>
 
-        <h2>8. Children&rsquo;s Privacy</h2>
+        <h2>8. Children&rsquo;s privacy</h2>
         <p>
           Our applications are not directed at children under the age of 13. We do not knowingly collect personal
           information from children. If you believe a child has provided us with personal information, please
           contact us and we will delete it promptly.
         </p>
 
-        <h2>9. Your Rights (POPIA)</h2>
+        <h2>9. Your rights (POPIA)</h2>
         <p>As a data subject under POPIA, you have the right to:</p>
         <ul>
           <li>Access the personal information we hold about you</li>
@@ -137,7 +134,7 @@ const PrivacyPage = () => (
           </a>
         </p>
 
-        <h2>10. Our Applications</h2>
+        <h2>10. Our applications</h2>
         <p>
           This policy applies to all applications built and published by Par Software, including:
         </p>
@@ -152,7 +149,7 @@ const PrivacyPage = () => (
           reports submitted by the user.
         </p>
         <p>
-          Purpose: to facilitate club membership management, beat bookings, and catch reporting for CPS members and
+          Purpose: running club membership, beat bookings, and catch reporting for CPS members and
           administrators.
         </p>
         <p>
@@ -160,7 +157,7 @@ const PrivacyPage = () => (
           outside of CPS administration.
         </p>
 
-        <h2>11. Changes to This Policy</h2>
+        <h2>11. Changes to this policy</h2>
         <p>
           We may update this Privacy Policy from time to time. When we do, we will update the &ldquo;Last
           updated&rdquo; date at the top of this document. Where changes are material, we will notify users through
@@ -168,7 +165,7 @@ const PrivacyPage = () => (
           acceptance of the updated policy.
         </p>
 
-        <h2>12. Contact Us</h2>
+        <h2>12. Contact us</h2>
         <p>
           If you have any questions about this Privacy Policy or how we handle your personal information, please
           contact:

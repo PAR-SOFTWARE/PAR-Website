@@ -19,13 +19,13 @@ const SupportCpsPage = () => (
           Support
         </p>
         <h1>
-          CPS App Support
+          CPS app support
         </h1>
         <p>
-          Need help with the CPS app? We&rsquo;re here to help.
+          If something in the CPS app isn&rsquo;t working, check the questions below or email us.
         </p>
 
-        <h2>Contact Us</h2>
+        <h2>Contact us</h2>
         <p>
           Email us at{' '}
           <a href="mailto:ruben@parsoftware.co.za">ruben@parsoftware.co.za</a> or{' '}
@@ -33,7 +33,7 @@ const SupportCpsPage = () => (
           and we&rsquo;ll get back to you as soon as possible.
         </p>
 
-        <h2>Frequently Asked Questions</h2>
+        <h2>Frequently asked questions</h2>
 
         <h3>How do I book a river beat, stillwater session, or the Lakenvlei hut?</h3>
         <p>
